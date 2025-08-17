@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    background-color: #161718;
+    color: white;
+}
+
+
+.main-heading{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+.main-heading span{
+    color: red;
+}
+
+
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 90%;
+  margin: auto;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  position: relative; 
+}
+
+.form {
+  flex-grow: 1;
+  position: relative;
+}
+
+.form input {
+  width: 100%;
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 10px 40px 10px 10px;
+}
+
+.form button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+
+.search-list {
+    position: absolute;
+    top: 100%;  
+    left: 0;
+    right: 0;
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 0 0 5px 5px;
+    z-index: 1000;
+    display: none;
+}
+.search-list-item {
+    display: flex;
+    gap: 10px;
+    padding: 8px;
+    cursor: pointer;
+}
+.search-item-thumbnail img {
+    width: 40px;
+    height: 60px;
+    object-fit: cover;
+}
+
+
+
+
+.display-movie {
+    display: flex;
+    align-items: flex-start;
+    width: 90%;
+    margin: auto;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: none;
+}
+.movie-picture img {
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.movie-text {
+    flex-grow: 1;
+}
+.movie-text h1 {
+    font-size: 2.5rem;
+    color: rgb(189, 27, 27);
+    margin-bottom: 10px;
+}
+.movie-details {
+    display: flex;
+    gap: 20px;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+}
+.movie-details p {
+    margin: 0;
+}
+.genre, .writer, .actors, .plot, .language, .awards {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+.genre b, .writer b, .actors b, .plot b, .language b, .awards b {
+    color: #9f0f0f;
+    font-size: 1.2rem;
+}
+.awards i{
+    margin-right: 5px;
+}
+.no-result{
+    color: #9f0f0f;
+
+}
